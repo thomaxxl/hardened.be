@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirecting — Hardened.be</title>
+  <meta http-equiv="refresh" content="0; url=/">
+  <script>
+    (function () {
+      var path = window.location.pathname.toLowerCase();
+      var target = "/";
+      if (path.indexOf("faq") !== -1 || path.indexOf("about") !== -1) {
+        target = "/#about";
+      } else if (path.indexOf("contact") !== -1) {
+        target = "/#contact";
+      } else if (path.indexOf("service") !== -1) {
+        target = "/#services";
+      }
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to <a href="/">Hardened.be</a>…</p>
+</body>
+</html>
